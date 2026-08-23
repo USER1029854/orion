@@ -1,0 +1,11 @@
+{
+  "ContractName": "VeOrnPausable",
+  "CompilerVersion": "v0.8.19+commit.7dd6d404",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "Proxy": "0",
+  "Implementation": "",
+  "LicenseType": "",
+  "ConstructorArguments": "0000000000000000000000000258f474786ddfd37abce6df6bbb1dd5dfc4434a"
+}

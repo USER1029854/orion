@@ -1,0 +1,3 @@
+  Installing /root/.heimdall/bin/heimdall-server
+   Installed package `heimdall v0.2.0` (executable `heimdall-server`)
+warning: be sure to add `/root/.heimdall/bin` to your PATH to be able to run the installed binaries

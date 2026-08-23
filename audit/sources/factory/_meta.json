@@ -1,0 +1,11 @@
+{
+  "ContractName": "OrionPoolV2Factory",
+  "CompilerVersion": "v0.7.4+commit.3f05b770",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "Proxy": "0",
+  "Implementation": "",
+  "LicenseType": "",
+  "ConstructorArguments": "00000000000000000000000033459acd9ca8493c0e0163eac92a928e293b2218"
+}

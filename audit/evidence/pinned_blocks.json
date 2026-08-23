@@ -1,0 +1,7 @@
+{
+  "pinned_at": "2026-08-23",
+  "eth": {"hex": "0x189fb41", "dec": 25819969, "rpc": "alchemy", "tvl_usd_approx": 121156},
+  "bsc": {"hex": "0x7038a3b", "dec": 117672507, "rpc": "nodereal", "tvl_usd_approx": 187854},
+  "polygon": {"hex": "0x5840876", "dec": 92538998, "rpc": "etherscan-v2-proxy", "tvl_usd_approx": 1636},
+  "fantom": {"hex": "NA", "note": "No RPC access (alchemy disabled, etherscan-v2 unsupported chainid 250); TVL=0 so deprioritized"}
+}

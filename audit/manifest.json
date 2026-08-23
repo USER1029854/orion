@@ -1,0 +1,13 @@
+{
+  "pinned_blocks": {"eth":25819969,"bsc":117672507,"polygon":92538998,"fantom":"NA"},
+  "claims": {
+    "S-1_pairs_uniform_stockUniV2": {"evidence":["evidence/pairs_bsc.json","evidence/pairs_eth.json","sources/factory/"],"note":"all 318 pairs codehash 952e808f0daee209 identical; pair source is stock Uni V2 with lock+K"},
+    "S-2_factories_byte_identical_eth_bsc": {"evidence":["inventory.md"],"note":"codehash b2ec344ec48e9e33 ETH==BSC; poly same size 11101B"},
+    "F-1_veORN_paused_frozen": {"evidence":["sources/eth_staking1_impl/","logs/vestate.txt"],"note":"isPaused=true; all user fns whenNotPaused"},
+    "F-2_veORN_admin_drain": {"evidence":["sources/eth_staking1_impl/contracts__legacy__governance__VeORNPausable.sol"],"note":"moveORNToVeLumia onlyAdmin whenPaused drains 965962 ORN"},
+    "F-3_exchange_deposit_withdraw_sound": {"evidence":["forkpoc/test/Exchange.t.sol","forkpoc/test/Exchange2.t.sol"],"note":"5 fork tests pass"},
+    "F-4_exchange_2023_reentrancy_path_removed": {"evidence":["evidence/exchange_analysis.md","decompiled/heimdall_bsc_exch/decompiled.sol"],"note":"swapThroughOrionPool absent; guards present"},
+    "F-5_exchange_exotic_dormant": {"evidence":["forkpoc/test/Exchange.t.sol","evidence/exchange_analysis.md"],"note":"broker-gated, no brokers, unprivileged calls revert"},
+    "R-1_tvl_reconciled": {"evidence":["evidence/defillama_protocol.json"],"note":"AMM BSC~$204k/DL$188k, ETH~$109k/DL$89k; veORN 965962 ORN*$0.0328=$31684 == DL Ethereum-staking $31980"}
+  }
+}

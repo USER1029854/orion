@@ -1,0 +1,1975 @@
+{
+ "chain": "bsc",
+ "factory": "0xE52cCf7B6cE4817449F2E6fA7efD7B567803E4b4",
+ "block": "0x7038a3b",
+ "n": 281,
+ "pairs": [
+  {
+   "pair": "0xc9807e3476d81cfb769122ed75ee4783ef9c2035",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 15062766796377311011,
+   "r1": 76648647014067
+  },
+  {
+   "pair": "0x48ceb32b7134b86f3b4333878aa27368ad40a295",
+   "token0": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 5957726998489,
+   "r1": 811099071575197616863
+  },
+  {
+   "pair": "0x684fd3c5cdfe279c82adc33029b095292d31ca35",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 4267244906265933277257,
+   "r1": 31171940562325
+  },
+  {
+   "pair": "0x43140d439a685e2b369b34ee31cacc429b1bb396",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 5120647481052150228720,
+   "r1": 7335352668285335662
+  },
+  {
+   "pair": "0x077e69289db783801b5900f680d9796d60053deb",
+   "token0": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 9652956577629478,
+   "r1": 5435720832798
+  },
+  {
+   "pair": "0x67de0fc6dd03ac8bd0063fab1b5ff26660fa6d9b",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 1612493644996454275673,
+   "r1": 1611172705137724161954
+  },
+  {
+   "pair": "0x5de1ae4211628a7d9d89fa29c1e026d66636fa46",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 4952944832197516,
+   "r1": 4963042125219192
+  },
+  {
+   "pair": "0x70e2a2a6c00caad4eb7e8d600b5c62e85ab0a642",
+   "token0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 304785133852664295,
+   "r1": 5420524722473
+  },
+  {
+   "pair": "0xde9c1f12b7ed093f0fd90ad8d35eb6806caa7035",
+   "token0": "0x4338665cbb7b2485a8855a139b75d5e34ab0db94",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 224269045285215,
+   "r1": 83923426
+  },
+  {
+   "pair": "0x0d8d1cdc1d4cf11e879a00d756526ad6267cace0",
+   "token0": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 294710987608555616,
+   "r1": 514199677036053701
+  },
+  {
+   "pair": "0x7164a4fd5ee68d794a4bb38c345eb7910c998750",
+   "token0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 6290988260771573,
+   "r1": 40003680
+  },
+  {
+   "pair": "0x2545d926bd314fde7f8ff5328a901e35d3bee9a8",
+   "token0": "0x4c97c901b5147f8c1c7ce3c5cf3eb83b44f244fe",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 904123890476488473,
+   "r1": 14868901790081966
+  },
+  {
+   "pair": "0xd00b272ffb1b57ca6d3b0801080e6a750b42b6d2",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xa7f552078dcc247c2684336020c03648500c6d9f",
+   "r0": 742,
+   "r1": 1349
+  },
+  {
+   "pair": "0xa4367df90d3cd06307190e2652e0ac21b5e469d5",
+   "token0": "0x17b7163cf1dbd286e262ddc68b553d899b93f526",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 401256785960896895,
+   "r1": 66913188408209
+  },
+  {
+   "pair": "0xac16a060bd8ddeb28bf9085e5d133e76eb92fd37",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xa844a24a7d9c38001dfd5686a45f87e43f052a5e",
+   "token0": "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 2457651244059383705,
+   "r1": 26576259300
+  },
+  {
+   "pair": "0xe692a317c6377fbac283fcb94bea96b9449698ed",
+   "token0": "0x4197c6ef3879a08cd51e5560da5064b773aa1d29",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x54b297219386353fb97b90fe705502b8b66f3afa",
+   "token0": "0x1af3f329e8be154074d8769d1ffa4ee058b1dbc3",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 760,
+   "r1": 1383
+  },
+  {
+   "pair": "0x7e42584b22156396d788e5e6e78dc4a8447402fd",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x8595f9da7b868b1822194faed312235e43007b49",
+   "r0": 10108965492724103,
+   "r1": 31644219572928533892
+  },
+  {
+   "pair": "0xfcd3e32f4aa18fa0b9558fd8aad1f35319c0ff3c",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xaef0d72a118ce24fee3cd1d43d383897d05b4e99",
+   "r0": 19,
+   "r1": 55498
+  },
+  {
+   "pair": "0xc21b42fdad0336a367c0e0b7d1b51d0eb0feaf07",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x85eac5ac2f758618dfa09bdbe0cf174e7d574d5b",
+   "r0": 26957625192816381,
+   "r1": 83015143413460184
+  },
+  {
+   "pair": "0x5dd10b9cc395c749ff58476e41a902a353bb8e29",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xc9849e6fdb743d08faee3e34dd2d1bc69ea11a51",
+   "r0": 2603295905004655,
+   "r1": 178451938590263793
+  },
+  {
+   "pair": "0x8984c068a47d452c000d2b0869ef4c19b28862c7",
+   "token0": "0xcc42724c6683b7e57334c4e856f4c9965ed682bd",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x08368da57921450e5b0cb102d15b7349607c4047",
+   "token0": "0x1ce0c2827e2ef14d5c4f29a091d735a204794041",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xeaaa73110ec8bb15066f9811b80eabf015c92792",
+   "token0": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x8a41b571a6f6e3590bd7a9a7d75c47f86c34c66a",
+   "token0": "0xb86abcb37c3a4b64f74f59301aff131a1becc787",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 65,
+   "r1": 15605
+  },
+  {
+   "pair": "0xede618e22332629233343ae8a6b1bb04e683c825",
+   "token0": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x1ae6417da93babcdfd258e539f129f8a0fdf95e0",
+   "token0": "0xbf7c81fff98bbe61b40ed186e4afd6ddd01337fe",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 56689287708569765905,
+   "r1": 1468372016577
+  },
+  {
+   "pair": "0xe0db8ac73f7f6fc5d6c4e7ddaa05d97ad6d6928b",
+   "token0": "0x7083609fce4d1d8dc0c979aab8c869ea2c873402",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 13066849446603035,
+   "r1": 86541285
+  },
+  {
+   "pair": "0xc63f1a8c5a2b66fa60137bc1a9ca2b4c82d2b9cc",
+   "token0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+   "token1": "0x3a06212763caf64bf101daa4b0cebb0cd393fa1a",
+   "r0": 76533814158186,
+   "r1": 13106702136020358031631
+  },
+  {
+   "pair": "0x16c28787071663a6e3945961cc9062c0b26ee49d",
+   "token0": "0x1af3f329e8be154074d8769d1ffa4ee058b1dbc3",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 1000,
+   "r1": 1000
+  },
+  {
+   "pair": "0x9355e56f25f856fe39d18cef76c59e8885fb9521",
+   "token0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 1000,
+   "r1": 1000
+  },
+  {
+   "pair": "0xae5e4cedaa424fd557343f8501ddd28235c2854c",
+   "token0": "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xd2ff27ba5a0b3068df9fe75a46f4e785f0db61a8",
+   "token0": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 2127789810122672060,
+   "r1": 3350991680
+  },
+  {
+   "pair": "0xfc6422c81831714bc1e8ecd1f949dc9ac4fde21d",
+   "token0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+   "token1": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xc50ae828a0b18669df5ff3ab03b571fea5b3f31f",
+   "token0": "0x947950bcc74888a40ffa2593c5798f11fc9124c4",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xec2be86a69f45aed1b81124a1ccf1f07d37ed017",
+   "token0": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "token1": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+   "r0": 1296751,
+   "r1": 36323360902273
+  },
+  {
+   "pair": "0xa6981ccc4210c9657393871826d585b71580d813",
+   "token0": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "token1": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xd6f2489fb1d72d05c1afddf752fb6fd2c44c245e",
+   "token0": "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xe48a4bf454548d636787242d806b8c2f27ef6f05",
+   "token0": "0x7e52a123ed6db6ac872a875552935fbbd2544c86",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 142123399,
+   "r1": 8929115287187
+  },
+  {
+   "pair": "0xb9531a46e12e90b17856169b59176cba3891489b",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xe4fa3c576c31696322e8d7165c5965d5a1f6a1a5",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x7466a1eea73d100ff3d0a970266cca3ddb36cfe6",
+   "token0": "0x4fa7163e153419e0e1064e418dd7a99314ed27b6",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 105314110354524480164135,
+   "r1": 8490479081283176
+  },
+  {
+   "pair": "0x6aa73864c80f1d6d06f7692a19dbf18435228912",
+   "token0": "0x4fa7163e153419e0e1064e418dd7a99314ed27b6",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 75192475689058367470555,
+   "r1": 4123051306028406527
+  },
+  {
+   "pair": "0x9004d72951f7a8d87bc388759d8d0b3e0a0e2c05",
+   "token0": "0x47bead2563dcbf3bf2c9407fea4dc236faba485a",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 117348803669319659372,
+   "r1": 461044197527407642
+  },
+  {
+   "pair": "0xc769f3a945e4be0741a54ff4a74ef4cc6cd9f260",
+   "token0": "0xadbaf88b39d37dc68775ed1541f1bf83a5a45feb",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 399725979638827128463899,
+   "r1": 6867298342753256150
+  },
+  {
+   "pair": "0x560d207609d9aa2b854d62a63ab615d69e9230a7",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xadbaf88b39d37dc68775ed1541f1bf83a5a45feb",
+   "r0": 281246061353298216,
+   "r1": 22909674462416825105
+  },
+  {
+   "pair": "0x8666c5d756808df9fe3310a250be42b63515c27d",
+   "token0": "0x4f491d389a5bf7c56bd1e4d8af2280fd217c8543",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x2ecce6e7c37bc671eb2f715c4ffb6c62457a3c9d",
+   "token0": "0xadbaf88b39d37dc68775ed1541f1bf83a5a45feb",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 6592335208446279614874,
+   "r1": 581947594169
+  },
+  {
+   "pair": "0x38c7cef2507a2434c4f831e6f850151db7e04233",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xa2b726b1145a4773f68593cf171187d8ebe4d495",
+   "r0": 58663258618980141083841,
+   "r1": 10999146933248231014752
+  },
+  {
+   "pair": "0x7457df30d7fe226cbf74a365a0ea283167807e03",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xbf7c81fff98bbe61b40ed186e4afd6ddd01337fe",
+   "r0": 12811371247075553962,
+   "r1": 3602203241182300373
+  },
+  {
+   "pair": "0x7939ef81c8f3c6a577db5624d211ce85f717b416",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x68e374f856bf25468d365e539b700b648bf94b67",
+   "r0": 1453484678273759359882,
+   "r1": 8325569478446729778754821
+  },
+  {
+   "pair": "0x7e4a2281a2a7291ffe13478f7c79e275a6353856",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xba2ae424d960c26247dd6c32edc70b295c744c43",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x849040a48d021d364e11aad1a556183166a99fd2",
+   "token0": "0x7950865a9140cb519342433146ed5b40c6f210f7",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x489b747d0db9a70892ecc37c22bbfbf47a0537ba",
+   "token0": "0x3a06212763caf64bf101daa4b0cebb0cd393fa1a",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 4568400714187281443938,
+   "r1": 61152895769814531
+  },
+  {
+   "pair": "0x546b73c0664d4c211555e64316cdac5382414490",
+   "token0": "0xba2ae424d960c26247dd6c32edc70b295c744c43",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 1312,
+   "r1": 776
+  },
+  {
+   "pair": "0xb7c931d67a6ad1c16d73174e3e4eeefd40c91dca",
+   "token0": "0x50d809c74e0b8e49e7b4c65bb3109abe3ff4c1c1",
+   "token1": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+   "r0": 10385502,
+   "r1": 1
+  },
+  {
+   "pair": "0xaf4cedc59991d9f7d739ccafba07f0bb5e43a99f",
+   "token0": "0x3a06212763caf64bf101daa4b0cebb0cd393fa1a",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 16470818763849661526138,
+   "r1": 215345227762597792
+  },
+  {
+   "pair": "0x4f12f9fefc163524c7afc80cc950e9f7684e0f3b",
+   "token0": "0x3a06212763caf64bf101daa4b0cebb0cd393fa1a",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 2490631853444349678163,
+   "r1": 56843809904595
+  },
+  {
+   "pair": "0x68ea87d0596303fcbb990cebc6025392a5a9bae7",
+   "token0": "0x27ae27110350b98d564b9a3eed31baebc82d878d",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x45d2706a0e2a7d7bcc51118b92038d7a4f04883e",
+   "token0": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 707217056935863496,
+   "r1": 8978460087
+  },
+  {
+   "pair": "0x87951b14ccc604d41f2e03cb36eff8198ed1207c",
+   "token0": "0x9d986a3f147212327dd658f712d5264a73a1fdb0",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 29909869157877411060,
+   "r1": 113668042352599496
+  },
+  {
+   "pair": "0x966175c2f35a28a9ad85073e6eb6aa92795e2014",
+   "token0": "0x9d986a3f147212327dd658f712d5264a73a1fdb0",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 37451942450136602087,
+   "r1": 209749704363364
+  },
+  {
+   "pair": "0x4f2f4b03b74231270008afb8e1178d55c880d50a",
+   "token0": "0x13616f44ba82d63c8c0dc3ff843d36a8ec1c05a9",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 270923117456771456,
+   "r1": 54583225141312244
+  },
+  {
+   "pair": "0x11ee2838b74c591191b8e054a13e5ec9fd7f07e7",
+   "token0": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 8610449523851927187,
+   "r1": 21543496221717478
+  },
+  {
+   "pair": "0x6854a0f3b216def4502238a9de4adc3071c70266",
+   "token0": "0x2763b15b36797f9152a6edf8bbe83ab889e2f69c",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 500685284623326116836,
+   "r1": 5398307620434801449
+  },
+  {
+   "pair": "0x764aecc7c8136f4501f75b3187ef6f8246c976ed",
+   "token0": "0x431e0cd023a32532bf3969cddfc002c00e98429d",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 41785786755172823847201,
+   "r1": 114950250715444532733
+  },
+  {
+   "pair": "0x6348baeb7938b9626cd9f05252c9b24853c335a2",
+   "token0": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "token1": "0xf9fbe825bfb2bf3e387af0dc18cac8d87f29dea8",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x662e71c3395957977772b4acb2ec070a9a0e0b5a",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xf9fbe825bfb2bf3e387af0dc18cac8d87f29dea8",
+   "r0": 4115312007877,
+   "r1": 42249936292080393403
+  },
+  {
+   "pair": "0x35ec37cfb06303d35a7a3035b6cfb4a5314f4816",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xbf7c81fff98bbe61b40ed186e4afd6ddd01337fe",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x559c3d172afec74971f9250a70c60e5196e498fd",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x71de20e0c4616e7fcbfdd3f875d568492cbe4739",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xf45e22e87ea47ffee0b9e1a5f1ac245b0bee3a98",
+   "token0": "0x4fa7163e153419e0e1064e418dd7a99314ed27b6",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 620173673,
+   "r1": 1
+  },
+  {
+   "pair": "0x37da2ab8ed3a0717f77ef42230301030b9509807",
+   "token0": "0x4338665cbb7b2485a8855a139b75d5e34ab0db94",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 328600840912204,
+   "r1": 15087700287840686
+  },
+  {
+   "pair": "0x55ccff82b57544c4bcab7421bc2b0ba460b1c877",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x6a1dbb620e625621b9af3ca5e98411c52a97a953",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xf8e99b3da0bfe91baf585a3774d62d942149210f",
+   "token0": "0xc51ef828319b131b595b7ec4b28210ecf4d05ad0",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 826701879588180078054,
+   "r1": 55569662521992197
+  },
+  {
+   "pair": "0x2b9605b70eeb6e1c2c1026cd35f563c52b9c6e17",
+   "token0": "0x44754455564474a89358b2c2265883df993b12f0",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 1912378012771200805485,
+   "r1": 645124923782017682
+  },
+  {
+   "pair": "0x4d384b373f886a286c657e0c99dc34dec058c161",
+   "token0": "0x44754455564474a89358b2c2265883df993b12f0",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x63d508f271213f0917fb7d30309576016ba29423",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xc51ef828319b131b595b7ec4b28210ecf4d05ad0",
+   "r0": 469964301525598847258,
+   "r1": 6560006962859671662587095
+  },
+  {
+   "pair": "0x3622fde4cd828b2a1ecae233f18f9b46f7ada3b8",
+   "token0": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+   "token1": "0xbf7c81fff98bbe61b40ed186e4afd6ddd01337fe",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x1eb4a3796862386475baf14aedcb748d9bebadff",
+   "token0": "0x1ce0c2827e2ef14d5c4f29a091d735a204794041",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x7ee33a3c986f86755f19f47fdd386249d5cc2509",
+   "token0": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "token1": "0xadbaf88b39d37dc68775ed1541f1bf83a5a45feb",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x40eb733cad9f41c2b2f5a6845f0738fa16270337",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xa184088a740c695e156f91f5cc086a06bb78b827",
+   "r0": 2204664919193584,
+   "r1": 1116244339878179
+  },
+  {
+   "pair": "0x4dd6c1e677e21fd6dc60aa61aadd1ec59a8848b6",
+   "token0": "0x474021845c4643113458ea4414bdb7fb74a01a77",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x586f45e43a1271db938b3fcee9ab63f97a96eb28",
+   "token0": "0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 2899081016182711733,
+   "r1": 9016109377050653721
+  },
+  {
+   "pair": "0x39153ea63dbe557716b32ec1b6db094dca17ff26",
+   "token0": "0x4bd17003473389a42daf6a0a729f6fdb328bbbd7",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 1111,
+   "r1": 901
+  },
+  {
+   "pair": "0x6e04eb731e59ad89897b659c0f6bfbaf5c1e7a85",
+   "token0": "0x2222227e22102fe3322098e4cbfe18cfebd57c95",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 11796,
+   "r1": 2164563687837686
+  },
+  {
+   "pair": "0x174ec16baf7e0947cfa904c3528707bdf20754f8",
+   "token0": "0x1af3f329e8be154074d8769d1ffa4ee058b1dbc3",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 808529181326468,
+   "r1": 5762507
+  },
+  {
+   "pair": "0xfa1fd188e86dc9bb3bc34d555707eaa0136451b9",
+   "token0": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 798683180654113928,
+   "r1": 175161008876812453
+  },
+  {
+   "pair": "0xe9d14cc3e237b4bdcd4d63cad4497249f6d1915c",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x9678e42cebeb63f23197d726b29b1cb20d0064e5",
+   "r0": 1390598524083392,
+   "r1": 543904983718596520
+  },
+  {
+   "pair": "0x7de037f877c1d3705a60df4fca195735a58be02c",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xf307910a4c7bbc79691fd374889b36d8531b08e3",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x9ea99ac0021dc1da87d38f1799d1f35c66ae61e6",
+   "token0": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "token1": "0xbf7c81fff98bbe61b40ed186e4afd6ddd01337fe",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xaef052395cef23b90b5435fc08f16aff1df947a5",
+   "token0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "token1": "0xcc42724c6683b7e57334c4e856f4c9965ed682bd",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xaa7fac6e207bd2d5de06d06d5ba5a8282924efdb",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xd944f1d1e9d5f9bb90b62f9d45e447d989580782",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x3122ab6964601e8c1a06ba02ff38c7f1c01d841d",
+   "token0": "0x23396cf899ca06c4472205fc903bdb4de249d6fc",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 146282000829345296,
+   "r1": 5979950
+  },
+  {
+   "pair": "0x1eca81b28fad1e76bffde3eee42f2901cdaba929",
+   "token0": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "token1": "0xf09a100c32d780f0a48754e43533f9fb374e85f9",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x7386fadc81901a665ee1a5e1ee33963908285ac4",
+   "token0": "0x7083609fce4d1d8dc0c979aab8c869ea2c873402",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 48337836904761,
+   "r1": 78605135830
+  },
+  {
+   "pair": "0xa2323e0a5307daf791cc34587b758b791e463e91",
+   "token0": "0x5b6afbd5184638c9c49c485c3de5ed56269ba6cb",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xab7a5fdfeda45b6492b3b446a2ee6344d1f4aa97",
+   "token0": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x2c7b15a01c9af6e95edeccb06382a58d3d0b9ce1",
+   "token0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+   "token1": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x8b75743731a10af988c4baf895a723024b4f5621",
+   "token0": "0x3a06212763caf64bf101daa4b0cebb0cd393fa1a",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 277945442606989666681,
+   "r1": 19581881
+  },
+  {
+   "pair": "0x2be713e0d2c310566eba5a491bbbd02e21db244e",
+   "token0": "0x155040625d7ae3e9cada9a73e3e44f76d3ed1409",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 405487277167576657177,
+   "r1": 10420818042496940
+  },
+  {
+   "pair": "0xe3a457357aa2bc7f4c4b4ca24869961631ba7c14",
+   "token0": "0x03ff0ff224f904be3118461335064bb48df47938",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 17158911590350977759,
+   "r1": 339640
+  },
+  {
+   "pair": "0x5f0bece8807eef1de952c8a53dcbcebec2469669",
+   "token0": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "token1": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x3f52b278c76cf38377ec108ef33552f98aeb0bfd",
+   "token0": "0x23396cf899ca06c4472205fc903bdb4de249d6fc",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x70cfb1f2ce2d28c003ef5c8983b173f8973c4f2d",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x72b7d61e8fc8cf971960dd9cfa59b8c829d91991",
+   "r0": 121582992208545206908,
+   "r1": 113529225824744673804
+  },
+  {
+   "pair": "0x36f690f8d8abe87f7c636874d6ab6dede6ca0957",
+   "token0": "0x50d809c74e0b8e49e7b4c65bb3109abe3ff4c1c1",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 1180,
+   "r1": 848
+  },
+  {
+   "pair": "0x9788ce62f408d134ca6f8bda23f7c719916c7ad2",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x6421531af54c7b14ea805719035ebf1e3661c44a",
+   "r0": 16072891907,
+   "r1": 1
+  },
+  {
+   "pair": "0xc82df514b8c298942addc1c97da5632c65bb21ef",
+   "token0": "0x603c7f932ed1fc6575303d8fb018fdcbb0f39a95",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xecd05a79df035cc68d25f495fea80a00d0aadb81",
+   "token0": "0x3fcca8648651e5b974dd6d3e50f61567779772a8",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 17880013036692331947,
+   "r1": 57344771999346031
+  },
+  {
+   "pair": "0x581061e98e50b9a2f26ca5f9ee5319686e71427d",
+   "token0": "0x37ce400c74dca3d992d8f71fd12a6e1bbe492e11",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x864d1b772e9e367e0520435a7ac5edb12e510858",
+   "token0": "0x762539b45a1dcce3d36d080f74d1aed37844b878",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x8a3dfd593796b56a72996fc975838a94ccdabbe5",
+   "token0": "0x8076c74c5e3f5852037f31ff0093eeb8c8add8d3",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xd12ed1bcd15eeba74a2d486f20d32f22472e3037",
+   "token0": "0xb2ebaa0ad65e9c888008bf10646016f7fcdd73c3",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 2858,
+   "r1": 350
+  },
+  {
+   "pair": "0xd357a17007df5abbba547cdccaf28e8b64d99ec7",
+   "token0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+   "token1": "0xbf7c81fff98bbe61b40ed186e4afd6ddd01337fe",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xbc50f5f1d84c1cf8d2ffa5450f8f0143239d2661",
+   "token0": "0x1af3f329e8be154074d8769d1ffa4ee058b1dbc3",
+   "token1": "0x7d5bc7796fd62a9a27421198fc3c349b96cdd9dc",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xe4a1c4158d96ebd0272606309d4d10adb727b820",
+   "token0": "0x82d2f8e02afb160dd5a480a617692e62de9038c4",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xaa943eae8af7b914587f1f78c1fac360072eabf0",
+   "token0": "0x0ebd9537a25f56713e34c45b38f421a1e7191469",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xbf95f1d2475feef22f979eefe6b0af75c460072a",
+   "token0": "0x27ae27110350b98d564b9a3eed31baebc82d878d",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 163079611324679562747075,
+   "r1": 177189900675771985668
+  },
+  {
+   "pair": "0x0c59efb8ff65af7d82350b5247c4e1752e6c2b0d",
+   "token0": "0x0d499b25bce7aa72bb6c50e434e2ed26fe1e785d",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 59298940219427211174,
+   "r1": 54088832
+  },
+  {
+   "pair": "0xfe0c01fec8594eae893325d4a78d01995c3e0800",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x6e9730ecffbed43fd876a264c982e254ef05a0de",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x489344657ab9a7c46b4dc4306878cdf2f714c59a",
+   "token0": "0xdd848e0cbfd3771dc7845b10072d973c375271e2",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 968638707191657076,
+   "r1": 16426
+  },
+  {
+   "pair": "0x9eebe533c78bdcfa66c8da5dc872364335ad23d7",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x8076c74c5e3f5852037f31ff0093eeb8c8add8d3",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x13b6a1f2fb19ca358fe831223cb423698fca3653",
+   "token0": "0x68e374f856bf25468d365e539b700b648bf94b67",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 52584,
+   "r1": 20
+  },
+  {
+   "pair": "0xdfd992a5df2fea10d464adc38dfdfef5a131b9ac",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x990fdeafde2ebc6d5f601d32aeb7947621340a21",
+   "token0": "0xbf5140a22578168fd562dccf235e5d43a02ce9b1",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xe86ff2f5080db6fdc7e02225e9a94da1fad3c594",
+   "token0": "0x8ff795a6f4d97e7887c79bea79aba5cc76444adf",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x093bd7fc58d3db564f76477e99ba4266f3c63822",
+   "token0": "0x8ff795a6f4d97e7887c79bea79aba5cc76444adf",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x69004448239602d51e65fd0d5387692df0823e5e",
+   "token0": "0x3d6545b08693dae087e957cb1180ee38b9e3c25e",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x0345a1599fd2fbb7f257c094e26ea83fbe9d026c",
+   "token0": "0x0d8ce2a99bb6e3b7db580ed848240e4a0f9ae153",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xb7db67b6795807cc4e0084653282a1c95ae989d6",
+   "token0": "0xb86abcb37c3a4b64f74f59301aff131a1becc787",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x7230a1ece888126214fc5c64b988e4de31456121",
+   "token0": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "token1": "0xfb6115445bff7b52feb98650c87f44907e58f802",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x7c0863341b852151b500fb63ed8dbbf32421f07a",
+   "token0": "0x56b6fb708fc5732dec1afc8d8556423a2edccbd6",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xfd403c0ea2207f71f7b7ee808356cb2bb5af0ffe",
+   "token0": "0x5f0da599bb2cccfcf6fdfd7d81743b6020864350",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x2bf6fed55640730427992d623321a11edf6cfc69",
+   "token0": "0x0eb3a705fc54725037cc9e008bdede697f62f335",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 267237737224335047,
+   "r1": 3106630587
+  },
+  {
+   "pair": "0x22a8007670fba9170173fcd44f41e889c42ca28c",
+   "token0": "0x16939ef78684453bfdfb47825f8a5f714f12623a",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xcdc422d810097536ba590392525686ae612201d1",
+   "token0": "0xd944f1d1e9d5f9bb90b62f9d45e447d989580782",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 5335,
+   "r1": 1022569
+  },
+  {
+   "pair": "0x1028d23a5f04ce44b4953e2544326cecd665fe93",
+   "token0": "0x52ce071bd9b1c4b00a0b92d298c512478cad67e8",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xd9784f574c0859e98f929071fee17cf038b6b05b",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x75de745a333a47fe786e8dbbf3e9440d3d5bc809",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x189c1956154443b6295b1c407acc0dc165a9cfdf",
+   "token0": "0x1fa4a73a3f0133f0025378af00236f3abdee5d63",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x3d58fdde735364392d55dbe0e2ba50cb50e39516",
+   "token0": "0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xebe096f4cfa33422fbde707b7fb6199f58d393a7",
+   "token0": "0x88f1a5ae2a3bf98aeaf342d26b30a79438c9142e",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xd3fa04cb49ac66e5e05d3a5893fceee46450d6e5",
+   "token0": "0x9ac983826058b8a9c7aa1c9171441191232e8404",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x0c81fc9ffed6c504804cbbe8dd4e1570728d7a07",
+   "token0": "0x101d82428437127bf1608f699cd651e6abf9766e",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x033e5f65706c35fbe9ae40907cff7401f4ac870f",
+   "token0": "0x857b222fc79e1cbbf8ca5f78cb133d1b7cf34bbd",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x39521b7abbdeafe5bf250de4d7f7aea522262377",
+   "token0": "0x51ba0b044d96c3abfca52b64d733603ccc4f0d4d",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 183093818466472501,
+   "r1": 24104883023584014
+  },
+  {
+   "pair": "0xeb66cc0bc1f3b3d8c922399bd4f19602cdbea55f",
+   "token0": "0x0f6655c4c2aedd0378bf055e8efa2df6020dff3a",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 44159,
+   "r1": 543910816857124932
+  },
+  {
+   "pair": "0x8230926d670500f35dca810c3385786d85925e15",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xdd848e0cbfd3771dc7845b10072d973c375271e2",
+   "r0": 75841230735,
+   "r1": 816727555789350384
+  },
+  {
+   "pair": "0xd4329f7dbb526cee01bdf89eb42f3891c196d77a",
+   "token0": "0x23396cf899ca06c4472205fc903bdb4de249d6fc",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 56431142107690535,
+   "r1": 1009140408316
+  },
+  {
+   "pair": "0xaba9fbad11b730488cbe76a2c667e668425cf559",
+   "token0": "0x23396cf899ca06c4472205fc903bdb4de249d6fc",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 1000,
+   "r1": 1000
+  },
+  {
+   "pair": "0x75fe91a3153069a964074044ef6f4fd956da89aa",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x9c65ab58d8d978db963e63f2bfb7121627e3a739",
+   "r0": 190047063848804,
+   "r1": 163820833826949070
+  },
+  {
+   "pair": "0x7cbabcb231ec1eb9a0d4aa3687c1d2f2c965ff3f",
+   "token0": "0x5512014efa6cd57764fa743756f7a6ce3358cc83",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xb31613fa1d5f3db738119f7d264a215fd60c0319",
+   "token0": "0x5512014efa6cd57764fa743756f7a6ce3358cc83",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 496491623297316828076,
+   "r1": 1198781461091682313
+  },
+  {
+   "pair": "0xa2947326c31fa087b693c50698066d47fc2044dc",
+   "token0": "0x893169619461d3aba810a40b5403c62f27e703f9",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x08e6595286b03a4254f0903992a44651ad2f4f2c",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xdd848e0cbfd3771dc7845b10072d973c375271e2",
+   "r0": 14755627991210163139,
+   "r1": 446313360167249220908845
+  },
+  {
+   "pair": "0x8ab5557dcaea73b28da5d755e0e420e33ee4eb81",
+   "token0": "0x44754455564474a89358b2c2265883df993b12f0",
+   "token1": "0x5621b5a3f4a8008c4ccdd1b942b121c8b1944f1f",
+   "r0": 2316984842766325963,
+   "r1": 1345585453631850556
+  },
+  {
+   "pair": "0x143f3e031528fe89027d21ba119e9320bee94b0e",
+   "token0": "0x13616f44ba82d63c8c0dc3ff843d36a8ec1c05a9",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 25319031435182820,
+   "r1": 37919800
+  },
+  {
+   "pair": "0x6de67f281cfb9eea1b921c7e1370bb13ca07b0ab",
+   "token0": "0x68e374f856bf25468d365e539b700b648bf94b67",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x1dd877e0334dc923a032a8ae16456295e758051d",
+   "token0": "0x6855f7bb6287f94ddcc8915e37e73a3c9fee5cf3",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x7ec64655ee0242285d00436c3a16894af018e12e",
+   "token0": "0x55654df0005b2916b21a2ca5232c6768ce86e24b",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x23ecad616bdacce0e1d3466909f48428110e1b28",
+   "token0": "0x55654df0005b2916b21a2ca5232c6768ce86e24b",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x79d3482f5595b80505b3029111bff319fdb4d3d7",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xcc42724c6683b7e57334c4e856f4c9965ed682bd",
+   "r0": 1022805520930901,
+   "r1": 10033170755429790
+  },
+  {
+   "pair": "0x4bc4df6e56d61f4ce673485fe3cc6fae9b9524ac",
+   "token0": "0x064c8e55aa484adbd58ca2d43343ef50137473b7",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x2aba565044271aa64f45b239612b0c5bb7850f72",
+   "token0": "0x87ffc48c9f89fc5dfa05836e083406d684fd6331",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x0005941eb188a8fd45fa4d6e3477de8e48e6d96d",
+   "token0": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+   "token1": "0xdd848e0cbfd3771dc7845b10072d973c375271e2",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x65fb555b89e76a4599ce0c894b58e1ec61d7e5db",
+   "token0": "0xa184088a740c695e156f91f5cc086a06bb78b827",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 393166901,
+   "r1": 5294288
+  },
+  {
+   "pair": "0xfca4ca1ea3737c78e415d6280220624e75b58f92",
+   "token0": "0xae0020860aa4295d3002fb6249ddabb510fc8ab2",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x530e01a737d546d60592e469c07f6538564eb370",
+   "token0": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x5f702db0c98b732b07c8acf0156e9d8c2f48061d",
+   "token0": "0x68e374f856bf25468d365e539b700b648bf94b67",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x8ff8599eaa06a628cf51eb29857295f1ab3b7a29",
+   "token0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+   "token1": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x1c52ff03a0188cdeb4376a7080bb4fa6bef76682",
+   "token0": "0x431e0cd023a32532bf3969cddfc002c00e98429d",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x57821ee5ceb446f39935ef695d912426c2af4256",
+   "token0": "0x064c8e55aa484adbd58ca2d43343ef50137473b7",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x63550a5f9e7bd095fd5a24dc7b1226199b7e12ea",
+   "token0": "0x3b98bbefe14b98000f10124ca95ed298ac9db3ff",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xce460b87fbed953dd9e142e87bbf2c3342e7046a",
+   "token0": "0xb54f34dba3d082fb57309f337b09da0d6b92dfef",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 1525538473696955412590560,
+   "r1": 170331671
+  },
+  {
+   "pair": "0xbf941ee777920b62b4bb58fb285b08acb1b49caf",
+   "token0": "0x8a7ca49f42e5196c26bb00fa014352e5d065db4d",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x31cffb2d3032593ef65dbf12e0005aca9981aa83",
+   "token0": "0x42f3008f6945f052c31e7680f7f78c512099b904",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x2e97527f9570ddbbbc242fd3fc8420a12fc797d0",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xad86d0e9764ba90ddd68747d64bffbd79879a238",
+   "r0": 4428223901665935034,
+   "r1": 80967901688847062698
+  },
+  {
+   "pair": "0xc31c2e5b89e90c5cf9b374daeaf5e28174d4a05f",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x7e624fa0e1c4abfd309cc15719b7e2580887f570",
+   "r0": 263266306009412055,
+   "r1": 13180846134140750998
+  },
+  {
+   "pair": "0xcea5f7f513112c9bc049eb4acf847e305fe41f92",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xac51066d7bec65dc4589368da368b212745d63e8",
+   "r0": 249059949906657697,
+   "r1": 1626715
+  },
+  {
+   "pair": "0xbbd2ae4fce500ead81fdba35d88b6375b0c2faaf",
+   "token0": "0x27ae27110350b98d564b9a3eed31baebc82d878d",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xdd071552fe1508425ae70df2f779c3297a94d2ab",
+   "token0": "0xacfc95585d80ab62f67a14c566c1b7a49fe91167",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x7cd349948c3e0ec33322fda0d12bc418c7b72829",
+   "token0": "0x4b6000f9163de2e3f0a01ec37e06e1469dbbce9d",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x450ea4b024f23d5de0c7bd92b5f0a92d2eb507a5",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xeec846f267a68dd4fbbb24ac3db08fa6fbd44ad1",
+   "r0": 33095884299,
+   "r1": 182505126189154023
+  },
+  {
+   "pair": "0xbcbc268facb05febd716698739fb27032cbe48e9",
+   "token0": "0x4197c6ef3879a08cd51e5560da5064b773aa1d29",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x1601f2e6ef82e32ff49231087baac9b5fb0c76c7",
+   "token0": "0x3ff997eaea488a082fb7efc8e6b9951990d0c3ab",
+   "token1": "0xa9c41a46a6b3531d28d5c32f6633dd2ff05dfb90",
+   "r0": 64,
+   "r1": 15812
+  },
+  {
+   "pair": "0x6bc8e69a6862d48863333a8f455b10013ee3b080",
+   "token0": "0xb44a9b6905af7c801311e8f4e76932ee959c663c",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xbf891eb97daee18850a6caecf369985edf6a85fc",
+   "token0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x6567376c8b7ebba75cfe767597288523f49ef125",
+   "token0": "0xa453e1ecd887d5080b13076a28744f37a03bb15c",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x05c04baa77601a5fa6bf7fc89733fea79480ec0a",
+   "token0": "0x211ffbe424b90e25a15531ca322adf1559779e45",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 50122523996686303209586,
+   "r1": 17960781597176417776
+  },
+  {
+   "pair": "0x88c2d43d6b1d4284f9115e801ba3c92396d62d69",
+   "token0": "0xadbaf88b39d37dc68775ed1541f1bf83a5a45feb",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 366195578718919550,
+   "r1": 4011963082109539
+  },
+  {
+   "pair": "0xa4e56337ac87e28e3c7fc8f5c2b90b41044aac38",
+   "token0": "0x72b7d61e8fc8cf971960dd9cfa59b8c829d91991",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x76f7f9826b2e6bf57506e35abeab6c536a4b4027",
+   "token0": "0x16939ef78684453bfdfb47825f8a5f714f12623a",
+   "token1": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x61a96be47c95fe1a3cdb499346e6231fc610744a",
+   "token0": "0x1c25222994531c4ac35e4d94bbf7552c9aa92e32",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 1922741427020910845,
+   "r1": 222824529123
+  },
+  {
+   "pair": "0x4a2707cbcb19a3e794709b2fce3499d1c0b4da6c",
+   "token0": "0x1c25222994531c4ac35e4d94bbf7552c9aa92e32",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 147467877757582293691612,
+   "r1": 4828634710929970110
+  },
+  {
+   "pair": "0xffe9301914451926d228f8cab7dd66d9852e76fa",
+   "token0": "0x4b5decb9327b4d511a58137a1ade61434aacdd43",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x82a8be955f6743d0d84a2ada944376ad12cc4b5c",
+   "token0": "0x02a40c048ee2607b5f5606e445cfc3633fb20b58",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x07a3dc59d79fe9317bef03ac7c443ec90ac319f9",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x66cafcf6c32315623c7ffd3f2ff690aa36ebed38",
+   "r0": 270476910994658889368,
+   "r1": 129981762069461058029021
+  },
+  {
+   "pair": "0xef06d52a053848dbc43cb6ebd4a2beed4cb78b90",
+   "token0": "0x02a40c048ee2607b5f5606e445cfc3633fb20b58",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 1617604438787870953640123,
+   "r1": 227847851965998367642
+  },
+  {
+   "pair": "0xcf4aa67f15f76a293bc95e4e12e9eacc4b248cbd",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x66109633715d2110dda791e64a7b2afadb517abb",
+   "r0": 77797108202872634182,
+   "r1": 9129647290
+  },
+  {
+   "pair": "0xa41b93cf76d5ef830e530a7c12bb408e9acb084e",
+   "token0": "0x000000000ca5171087c18fb271ca844a2370fc0a",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xb95f0ad52ab09a04cb327cfd43e81ee6e22740b5",
+   "token0": "0xa2b726b1145a4773f68593cf171187d8ebe4d495",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 278172538154404,
+   "r1": 7272249
+  },
+  {
+   "pair": "0x88a66fedab11005182f6d85f45424dbe98c45d38",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x9d986a3f147212327dd658f712d5264a73a1fdb0",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xd6d02aaab7662cffef8752a3275b7eeece44022e",
+   "token0": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "token1": "0xf9cec8d50f6c8ad3fb6dccec577e05aa32b224fe",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x130cff5270c84d8f16b61a5ef91a11b7d13ac378",
+   "token0": "0x86a8b8ac5d16d8891098796a0dab4902182e19e2",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x87c9ee279e92ed88b821a525aaede4cc679f3c53",
+   "token0": "0x86a8b8ac5d16d8891098796a0dab4902182e19e2",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xe56d74b7ddd47366395af85ec8d1bbc8fddf4527",
+   "token0": "0x4338665cbb7b2485a8855a139b75d5e34ab0db94",
+   "token1": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+   "r0": 14992195133955464,
+   "r1": 68925697197289692
+  },
+  {
+   "pair": "0x5fb858a60bfe6c2c7ac226f7e7b41ca01f2fb57b",
+   "token0": "0x77018282fd033daf370337a5367e62d8811bc885",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 768750053460823444763,
+   "r1": 16727456741755084
+  },
+  {
+   "pair": "0xa188c0a9dd2f3e55b9bae07362d0179434dee3ea",
+   "token0": "0x1ce0c2827e2ef14d5c4f29a091d735a204794041",
+   "token1": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x96fb5c134e9381dea9ceb85fada96626c4c8b744",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 1682088480695457070,
+   "r1": 1172235984100063223262
+  },
+  {
+   "pair": "0xd6806b2cdfe011c854251e4e47a713ae09ba28cb",
+   "token0": "0x66109633715d2110dda791e64a7b2afadb517abb",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xb387c824cafe52b25fbbe793d7b6800b1ddbfe7d",
+   "token0": "0x5492ef6aeeba1a3896357359ef039a8b11621b45",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 182093348193649899728235133,
+   "r1": 53644477481612523973
+  },
+  {
+   "pair": "0x3156834f1deaddd9c33df6b6c124d2506aa25518",
+   "token0": "0x5492ef6aeeba1a3896357359ef039a8b11621b45",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 16170757952083065453,
+   "r1": 40054007719
+  },
+  {
+   "pair": "0x04ccc5edea307e55dfad18abd3526087a137d415",
+   "token0": "0x982270d92121c679a52e3806d8e71ccec80748da",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 116178898065624,
+   "r1": 33358101574795
+  },
+  {
+   "pair": "0xa469bcdc2d61b2f7507d0b43010127cfbc6cc6eb",
+   "token0": "0x5492ef6aeeba1a3896357359ef039a8b11621b45",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 9257551983468424556,
+   "r1": 31494
+  },
+  {
+   "pair": "0x7577d2d4d898dea5f8146ec1c1085cc3adf0afac",
+   "token0": "0x6ad7e691f1d2723523e70751f82052a8a2c47726",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xb8a1a28e1ce527a249f55729b7f96a3fa113c8d1",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xc499bebf03d67594178276692c59f704548ffea3",
+   "r0": 4902249151910896720,
+   "r1": 5100000000000000000
+  },
+  {
+   "pair": "0x2063c7326c3a6b044b1839c6f80a03f3954e30d7",
+   "token0": "0x47bead2563dcbf3bf2c9407fea4dc236faba485a",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x74fa25634beb6f1f659966c19d8e92b8b7f0195a",
+   "token0": "0x92333a0ad6930ddd73fb310bac648ed1f451907e",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 281204138086569723779,
+   "r1": 29200529916821
+  },
+  {
+   "pair": "0xddf1de34745d9e860e94f3212e3d4fd58523d721",
+   "token0": "0x1f9f6a696c6fd109cd3956f45dc709d2b3902163",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x7462d2622544635e8fb65a330f4ac9b629abc9cd",
+   "token0": "0xa719b8ab7ea7af0ddb4358719a34631bb79d15dc",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x91cf20065c3cde9617f3edb3a3ef63d5e0c5846c",
+   "token0": "0x8523518001ad5d24b2a04e8729743c0643a316c0",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x47e3669792082b82e71935681172533e7afc90de",
+   "token0": "0x56672ecb506301b1e32ed28552797037c54d36a9",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x55d9274d36910799e8d83ebb3fa2ecbdd9ee056e",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xdf73f0bd519a836c90b04eeeb253ee4be2564f89",
+   "r0": 9962279253100723,
+   "r1": 11991154945208172464744814
+  },
+  {
+   "pair": "0x57e149279724b232954452cb7bcfe874f8c8c381",
+   "token0": "0x90ed8f1dc86388f14b64ba8fb4bbd23099f18240",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x46865b3299962051178cbfacf27c87fa011a1184",
+   "token0": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+   "token1": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xf277f06880028c0acc0040e3081fdeec85e0246e",
+   "token0": "0xb6d8ee99d5d6cfe7d80b666e6ff5e74e3f72756b",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x8e242d6130d1fb41885c1ab733a3ac1db48eeb02",
+   "token0": "0x195de011a1f5bf44b64a9474c62da964f68cd34f",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 3618877210491415886036,
+   "r1": 3480464473933301888
+  },
+  {
+   "pair": "0xd2cd5fe28ad0fa7aa7f69ea55731662358529945",
+   "token0": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "token1": "0xa7f552078dcc247c2684336020c03648500c6d9f",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x4138f976f017a5a5b25950e8d535d62450eabe55",
+   "token0": "0x6679eb24f59dfe111864aec72b443d1da666b360",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xd244d4e68e1ec8a299e5709f6c1aaaf870c9ab98",
+   "token0": "0x77018282fd033daf370337a5367e62d8811bc885",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x44e067fca63d1e023df2cdf5ee8feac76623c9a5",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x77018282fd033daf370337a5367e62d8811bc885",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xce77b688bf86f33704344db8eb9f3f526eb5e932",
+   "token0": "0x4c97c901b5147f8c1c7ce3c5cf3eb83b44f244fe",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x066a6e0be87b965606d3fa4f3fd9107c9ac58200",
+   "token0": "0x18aa037991eacf68b8126a4860e59b527e5c0523",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xb18d942e0dffe87c2fd51f0b53b19309458027c9",
+   "token0": "0x45ff7117cea76823acf373fb689802719e161cd5",
+   "token1": "0xa5ec630b56aeb32838278aee43fe3b78285e9618",
+   "r0": 20000000000000000,
+   "r1": 20000000000000000
+  },
+  {
+   "pair": "0x1b7123eb10a6b1f9c2b513e95e29bc6e6d684a8f",
+   "token0": "0x49ee51ce707f2e3a71d244b18a49378debc3b05d",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 539843142250457851159,
+   "r1": 243125293205
+  },
+  {
+   "pair": "0xc5f70b7cfedaf4b6655c631b60df601b5706f096",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xecb19b2a4e9c76ce748cf33f68f0857288f9f090",
+   "r0": 3565878514684952976,
+   "r1": 81937254452324
+  },
+  {
+   "pair": "0xa772a5271cc5b8b4cb630cd0cc922e35f9da5c2d",
+   "token0": "0x3447ac4ad1153ba762034ee7b8ac637c553a9134",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xcea87a9930eb3079eb266b76a5c755e6a4f4e984",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0x6679eb24f59dfe111864aec72b443d1da666b360",
+   "r0": 344459,
+   "r1": 6
+  },
+  {
+   "pair": "0x612981cb3d4793f16056aa5cfeb4a0d04074ae2c",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xc7e10847dc6b21e1d36431a25a91e25c254b00cf",
+   "r0": 1494382002469,
+   "r1": 2240045005304
+  },
+  {
+   "pair": "0x5266b87c6aef64599b23f0a1223794a340b7db67",
+   "token0": "0x02a40c048ee2607b5f5606e445cfc3633fb20b58",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xdc4d4981a3695c28e176d2dcd05c2246d0114c60",
+   "token0": "0x5492ef6aeeba1a3896357359ef039a8b11621b45",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 14849864621662069942382,
+   "r1": 7205603561293122
+  },
+  {
+   "pair": "0x21fb1e55ac7f1d205f18a3f7b37b63db4da5b628",
+   "token0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 1045189992256782152,
+   "r1": 2553979749306521999519
+  },
+  {
+   "pair": "0xda2ad16878662031cc38a96179bcbe8f6c1bf677",
+   "token0": "0x07ee4a4103a74749c989ac3436aa6a7243f4af29",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xdacb4f05e4e46f4c20bec8123ff90ef5d086618c",
+   "token0": "0x53187d8a21260766e3fbf99acd69ce657309f15e",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 74973238517545059061559515,
+   "r1": 40221253653268168
+  },
+  {
+   "pair": "0x5b4182dd553307a0be91c148f65813a37144a4a6",
+   "token0": "0x53187d8a21260766e3fbf99acd69ce657309f15e",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xb58d6ca8be8a61578a4d61a7bae482be6267cccc",
+   "token0": "0x762539b45a1dcce3d36d080f74d1aed37844b878",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 6159651248986391870220,
+   "r1": 479498669
+  },
+  {
+   "pair": "0xe4130e1f9e485bebb10e750d1d8b5968f05e4502",
+   "token0": "0x872a34ebb2d54af86827810eebc7b9dc6b2144aa",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 910576830763727,
+   "r1": 1914
+  },
+  {
+   "pair": "0x5a0b177dcaf045f112ed3f59382a00fa6c0d2f11",
+   "token0": "0xa7f552078dcc247c2684336020c03648500c6d9f",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x981731b5412f0a03ccde76cc18af03877713423d",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xfe4eb925914bf72f6fc19b98b359e246ac3df132",
+   "r0": 2695685029398744,
+   "r1": 1369774714222
+  },
+  {
+   "pair": "0xd48911d782c0c44267cd85e4e1495e262350e02d",
+   "token0": "0x1b014b9b81f2450f31ea0c342a4a899ff706bf3e",
+   "token1": "0x55d398326f99059ff775485246999027b3197955",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xc11546ceb73e84dbc6809713a040aea2f1209799",
+   "token0": "0x1b014b9b81f2450f31ea0c342a4a899ff706bf3e",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x5e9a2009145e5611909c45437534e360377f289a",
+   "token0": "0xda8f07e6a964179a49e30c183a236332e5dc7f07",
+   "token1": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+   "r0": 169105107496874389529618670,
+   "r1": 31436516636067488315
+  },
+  {
+   "pair": "0xecccad845d8cd7a1a5ed2775b7634ad17da3d21d",
+   "token0": "0x86028c1c730943ab56ebb7d6f39e20ad22121004",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xc8adb90f25196a06a670215483bbefb304c282d1",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xe9cd2668fb580c96b035b6d081e5753f23fe7f46",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x129ba1141a5ef746f39f4b3bb07b606b2020496a",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xc4da120a4acf413f9af623a2b9e0a9878b6a0afe",
+   "r0": 1,
+   "r1": 16659986639946559786
+  },
+  {
+   "pair": "0x8ac64fcfc483d9343ee11be2c4a2f46c329a37df",
+   "token0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "token1": "0xc4da120a4acf413f9af623a2b9e0a9878b6a0afe",
+   "r0": 1,
+   "r1": 3340013360053440214
+  },
+  {
+   "pair": "0xae5d1fd8c2b06786d9a3e7cd70b79c757c33ebec",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xa62fe50a432b4409745c844adaa746737a2a6858",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xd8c76380a0a149cff6914f57f7dc60f82acbc8c1",
+   "token0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "token1": "0xa62fe50a432b4409745c844adaa746737a2a6858",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x7e95acfc10edd09a6adb1c8176eeffdaab1c6595",
+   "token0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "token1": "0xcdf253ca71d4cad50b8933276672792b90ae41d0",
+   "r0": 100000000000000000,
+   "r1": 10000000000000000000
+  },
+  {
+   "pair": "0xb30c39f2e7dd919c3299572b00c5a8f65f36bf30",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xcdf253ca71d4cad50b8933276672792b90ae41d0",
+   "r0": 200000000000000000,
+   "r1": 10000000000000000000
+  },
+  {
+   "pair": "0x12c4fddb5d85e2b016f69dfd83ed33c88a529a45",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xd05c8a03c62000b8625d8ff46f96269d32c7547d",
+   "r0": 100000000000000000,
+   "r1": 10000000000000000000
+  },
+  {
+   "pair": "0x747af32562dd32e5c86a4171aa8418ea6ec22904",
+   "token0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "token1": "0xd05c8a03c62000b8625d8ff46f96269d32c7547d",
+   "r0": 100000000000000000,
+   "r1": 10000000000000000000
+  },
+  {
+   "pair": "0x1a964f04d22d7e9ba7e0b7b638cded89ae1642d4",
+   "token0": "0x080c5bec7eceeaea09c56d556b0e0c0905fc254c",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 1745486514916201259298,
+   "r1": 580533344710827
+  },
+  {
+   "pair": "0x47b3f2e42cdd317df38d0f6fc9caa2786fb15023",
+   "token0": "0x426530fdd33f7d379a1ab5d105b3b72377c8e7de",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xc6f2c9b5d162d67af0dc1fee1d1c4b643ff265ad",
+   "token0": "0x8c550f10a2f26313c76a22c5c90abd298054aad9",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x9b552548c120cac68a1f6efed2d1c98df1492c20",
+   "token0": "0x39d4549908e7adcee9b439429294eeb4c65c2c9e",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x71bff7f5c01c9fb3d0dd60ccc9acf75d4232deb1",
+   "token0": "0xdf4cc4609d5e1b510abd772c70ca1947a9427303",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0x3a4b609f7b05ac39ad08790e62824266b6d3eac2",
+   "token0": "0x40af3827f39d0eacbf4a168f8d4ee67c121d11c9",
+   "token1": "0xadbaf88b39d37dc68775ed1541f1bf83a5a45feb",
+   "r0": 515387032850559882,
+   "r1": 44053625205225890153
+  },
+  {
+   "pair": "0xbef6155df65f9ffb8059d437ab5d701d4c019f52",
+   "token0": "0x78f5d389f5cdccfc41594abab4b0ed02f31398b3",
+   "token1": "0xa184088a740c695e156f91f5cc086a06bb78b827",
+   "r0": 2938602986578525018,
+   "r1": 297515454766533601
+  },
+  {
+   "pair": "0xd2684dc4e53085e6abcfcee06658c8e32cf13f81",
+   "token0": "0xca1acab14e85f30996ac83c64ff93ded7586977c",
+   "token1": "0xe02df9e3e622debdd69fb838bb799e3f168902c5",
+   "r0": 3408040846301,
+   "r1": 19732918438410561180
+  },
+  {
+   "pair": "0xd1f112f5cb300e956fa6276420fa6342a4daf733",
+   "token0": "0x22a213852cee93eb6d41601133414d180c5684c2",
+   "token1": "0x4f8b986ecffe7bed5dbeb2b49310fb00ca85a539",
+   "r0": 5500899339697224,
+   "r1": 1891897616640366338
+  },
+  {
+   "pair": "0xa75a3fd0ea8f1707a6cef159d5a252771fecd2a6",
+   "token0": "0xbe1a001fe942f96eea22ba08783140b9dcc09d28",
+   "token1": "0xcffd4d3b517b77be32c76da768634de6c738889b",
+   "r0": 809402399315379450,
+   "r1": 1273288805678082669841
+  },
+  {
+   "pair": "0x1729b8401ecfd9e2d92fa355ef9a0d7dbab22760",
+   "token0": "0x55d398326f99059ff775485246999027b3197955",
+   "token1": "0xca3f508b8e4dd382ee878a314789373d80a5190a",
+   "r0": 65314962580138906,
+   "r1": 30921066269534614
+  },
+  {
+   "pair": "0xe49940f099e5512fcb9ed89181ed22f3d1a8f9c3",
+   "token0": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "token1": "0xc762043e211571eb34f1ef377e5e8e76914962f9",
+   "r0": 15113603260602601,
+   "r1": 194254214681577142
+  },
+  {
+   "pair": "0x5c33e39b5ec5721a58ef11cc2c3693f0f288d57d",
+   "token0": "0x4338665cbb7b2485a8855a139b75d5e34ab0db94",
+   "token1": "0x47bead2563dcbf3bf2c9407fea4dc236faba485a",
+   "r0": 422969014594973,
+   "r1": 5389221754578946100
+  },
+  {
+   "pair": "0x01127e052d0852cecbc682f206b2d196574bee0a",
+   "token0": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "token1": "0xe02df9e3e622debdd69fb838bb799e3f168902c5",
+   "r0": 4593339916391418,
+   "r1": 9124143740809922166
+  },
+  {
+   "pair": "0xd69b6b083fdc5778775173057ab83d059d0adbac",
+   "token0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token1": "0xea998d307aca04d4f0a3b3036aba84ae2e409c0a",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xc04b7d5a624327ce7fdb20a1876e1020b3e65f54",
+   "token0": "0x0d8ce2a99bb6e3b7db580ed848240e4a0f9ae153",
+   "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "r0": 136849027919538638,
+   "r1": 150297830164020
+  },
+  {
+   "pair": "0xc75035fddc801e336c9b86c410c84f4e4a25c392",
+   "token0": "0x0d8ce2a99bb6e3b7db580ed848240e4a0f9ae153",
+   "token1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "r0": 123626903013228,
+   "r1": 81384209762997
+  },
+  {
+   "pair": "0x277667efa7d0d0c0f2b957dc5741af735b0ca6f0",
+   "token0": "0x1ce0c2827e2ef14d5c4f29a091d735a204794041",
+   "token1": "0x4338665cbb7b2485a8855a139b75d5e34ab0db94",
+   "r0": 27106905805680351,
+   "r1": 3796114469095508
+  },
+  {
+   "pair": "0xbe2d2074f233a9f3fd8dd35ec3d541c579dd15b4",
+   "token0": "0x76a797a59ba2c17726896976b7b3747bfd1d220f",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 252974796,
+   "r1": 2814612687
+  },
+  {
+   "pair": "0x51464b2cc1b08820e992880fc0b9e0aa5b37d8df",
+   "token0": "0xa1faa113cbe53436df28ff0aee54275c13b40975",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  },
+  {
+   "pair": "0xde9fe516713791f412d6223ce9710a169bbeeae7",
+   "token0": "0x031b41e504677879370e9dbcf937283a8691fa7f",
+   "token1": "0xe4ca1f75eca6214393fce1c1b316c237664eaa8e",
+   "r0": 0,
+   "r1": 0
+  }
+ ]
+}

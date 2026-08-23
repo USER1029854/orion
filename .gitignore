@@ -1,0 +1,6 @@
+# Foundry build artifacts
+audit/forkpoc/out/
+audit/forkpoc/cache/
+audit/forkpoc/broadcast/
+# large intermediate decompiler hex dumps
+audit/decompiled/*.hex

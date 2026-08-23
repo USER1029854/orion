@@ -1,0 +1,1 @@
+isPaused=true admin=0xA6feC774653d8Bc165A6Fb0DBf40A839A2165C26 smartOwner=0x7064e664368efC45D9dedeB192a6612D46cb8d70 rewardRate=1.653e44 allStake=6.42e15
